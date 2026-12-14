@@ -1,6 +1,6 @@
 # Katabump-Renewal
 
-基于 GitHub Actions + SeleniumBase 的 Katabump 自动续期脚本，支持多账号，可选代理与 Telegram 通知。
+基于 Github Actions + SeleniumBase 的 Katabump 自动续期脚本，支持多账号，可选代理与 Telegram 通知。
 
 ## 1. 仓库结构
 
